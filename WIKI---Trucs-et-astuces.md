@@ -7,5 +7,6 @@ Insérer un ou plusieurs fichiers sur le serveur SFTP distant :
 2. Télécharger le fichier existant en local :
 
 `put "/home/alexandre/Desktop/DINSIC\ -\ SIRH-MQD/PAY/Etat\ Civil.csv" .`
+
 `mput "/home/alexandre/Desktop/DINSIC\ -\ SIRH-MQD/PAY/*.csv" .`
 
