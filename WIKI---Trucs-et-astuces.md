@@ -1,4 +1,6 @@
 Insérer un ou plusieurs fichiers sur le serveur SFTP distant :
+0. Démarrer la machine virtuelle:
+`VirtualBox > Démarrer`
 
 1. Se connecter sur le serveur distant :
 
