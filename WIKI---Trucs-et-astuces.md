@@ -4,7 +4,7 @@ Insérer un ou plusieurs fichiers sur le serveur SFTP distant :
 
 1. Se connecter sur le serveur distant :
 
-`sftp sftpuser-mqdsirh@localhost`
+`sftp -P 2222 sftpuser-mqdsirh@localhost`
 
 2. Télécharger le fichier existant en local :
 
