@@ -6,7 +6,10 @@ Insérer un ou plusieurs fichiers sur le serveur SFTP distant :
 
 `sftp -P 2222 sftpuser-mqdsirh@localhost`
 
-2. Télécharger le fichier existant en local :
+2: Se positionner dans le dossier Pay:
+`cd sirh-paye-data/pay`
+
+3. Télécharger le fichier existant en local :
 
 `put "/home/alexandre/Desktop/DINSIC\ -\ SIRH-MQD/PAY/Etat\ Civil.csv" .`
 
