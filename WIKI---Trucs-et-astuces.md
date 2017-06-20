@@ -1,4 +1,4 @@
-Insérer un ou plusieurs fichiers sur le serveur SFTP distant :
+- Insérer un ou plusieurs fichiers sur le serveur SFTP distant :
 
 0. Démarrer la machine virtuelle :
 
@@ -41,3 +41,7 @@ Insérer un ou plusieurs fichiers sur le serveur SFTP distant :
 5. Télécharger le fichier existant dans le code source :
 
 `put <DESKTOP_SOURCE_CODE_REPOSITORY_LOCATION>/mqd-root-project/supplier/config/template/livraison/Utilisateurs.csv`
+
+- Décompresser une archive protégée par un mot de passe (e.g. DGAC) :
+
+`7z x <ARCHIVE_NAME>.zip -aoa -o<TARGET_LOCAL_DIRECTORY> -p <ARCHIVE_PASSWORD>`
