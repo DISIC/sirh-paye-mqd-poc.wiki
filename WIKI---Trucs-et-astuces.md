@@ -68,4 +68,4 @@ Exécuter la commande suivante pour installer les librairies sur votre poste de 
 
 `7z x -y <ARCHIVE_NAME>.zip -aoa -o<TARGET_LOCAL_DIRECTORY> -p<ARCHIVE_PASSWORD>`
 
-WARNING : Special characters (e.g. $) in password must be escaped (e.g. \$).
+WARNING : Special characters (e.g. $) in password must be escaped (e.g. \\$).
