@@ -14,7 +14,7 @@ Insérer un ou plusieurs fichiers sur le serveur SFTP distant :
 
 `put <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/Etat\ Civil.csv`
 `put <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/Absence.csv`
-`put <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/Adresse.csv
+`put <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/Adresse.csv`
 `put <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/Carriere.csv`
 `put <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/Coor\ banc.csv`
 `put <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/Enfants.csv`
