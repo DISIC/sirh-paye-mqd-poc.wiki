@@ -48,7 +48,7 @@
 
 Exécuter la commande suivante pour savoir sur quelle version de CentOS vous êtes :
 
-`cat /etc/*release`
+`sudo cat /etc/*release`
 
 Exécuter la commande suivante pour installer le repository EPEL associé à votre version de CentOS (e.g. CentOS 7) :
 
@@ -58,7 +58,7 @@ Exécuter la commande suivante pour installer le repository EPEL associé à vot
 
 Exécuter la commande suivante pour vérifier que le repository EPEL est activé en regardant s'il fait parti de la liste des repositories :
 
-`yum repolist`
+`sudo yum repolist`
 
 Exécuter la commande suivante pour installer les librairies sur votre poste de travail :
 
