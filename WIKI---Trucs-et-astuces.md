@@ -10,9 +10,22 @@ Insérer un ou plusieurs fichiers sur le serveur SFTP distant :
 2. Se positionner dans le dossier Pay:
 `cd sirh-paye-data/pay`
 
-3. Télécharger le fichier existant en local :
+3. Télécharger les fichiers existants en local issus de l'archive "[PAY]_Alignement_-_Listes_Non_alignés_(KA).zip" :
 
-`put "/home/alexandre/Desktop/DINSIC\ -\ SIRH-MQD/PAY/Etat\ Civil.csv" .`
+`put <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/Etat\ Civil.csv`
+`put <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/Absence.csv`
+`put <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/Adresse.csv
+`put <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/Carriere.csv`
+`put <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/Coor\ banc.csv`
+`put <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/Enfants.csv`
+`put <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/Global.csv`
+`put <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/NBI.csv`
+`put <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/Position.csv`
+`put <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/Temps\ de\ travail.csv`
 
-`mput "/home/alexandre/Desktop/DINSIC\ -\ SIRH-MQD/PAY/*.csv" .`
+4. Se positionner dans le dossier Pay:
+`cd ../user`
 
+5. Télécharger le fichier existant dans le code source :
+
+`put <DESKTOP_SOURCE_CODE_REPOSITORY_LOCATION>/mqd-root-project/supplier/config/template/livraison/Utilisateurs.csv`
