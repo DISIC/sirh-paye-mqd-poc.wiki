@@ -1,0 +1,42 @@
+- Décompresser l'archive DGAC.zip
+
+Suivre les étapes de décompresser une archive protégée par un mot de passe :
+https://github.com/DISIC/sirh-paye-mqd-poc/wiki/WIKI---Trucs-et-astuces
+
+- Insérer un ou plusieurs fichiers sur le serveur SFTP distant :
+
+0. Démarrer la machine virtuelle :
+
+`VirtualBox > Démarrer`
+
+1. Se connecter sur le serveur distant :
+
+`sftp -P 2222 sftpuser-mqdsirh@localhost`
+
+2. Se positionner dans le dossier DGAC :
+
+`cd sirh-paye-data/dgac`
+
+3. Télécharger les fichiers existants en local issus de l'archive "DGAC.zip" :
+
+`put <DESKTOP_PAY_REPOSITORY_LOCATION>/DGAC/MQD_DONNEES_GA_ADRESSE.txt`
+
+`put <DESKTOP_PAY_REPOSITORY_LOCATION>/DGAC/MQD_DONNEES_GA_BANQUE.txt`
+
+`put <DESKTOP_PAY_REPOSITORY_LOCATION>/DGAC/MQD_DONNEES_GA_CARRIERE.txt`
+
+`put <DESKTOP_PAY_REPOSITORY_LOCATION>/DGAC/MQD_DONNEES_GA_CIVIL.txt`
+
+`put <DESKTOP_PAY_REPOSITORY_LOCATION>/DGAC/MQD_DONNEES_GA_NBI.txt`
+
+`put <DESKTOP_PAY_REPOSITORY_LOCATION>/DGAC/MQD_DONNEES_GA_PENSION.txt`
+
+`put <DESKTOP_PAY_REPOSITORY_LOCATION>/DGAC/MQD_DONNEES_GA_POSITION.txt`
+
+`put <DESKTOP_PAY_REPOSITORY_LOCATION>/DGAC/MQD_DONNEES_GA_PROCHAIN.txt`
+
+`put <DESKTOP_PAY_REPOSITORY_LOCATION>/DGAC/MQD_DONNEES_GA_RETRAITE.txt`
+
+`put <DESKTOP_PAY_REPOSITORY_LOCATION>/DGAC/MQD_DONNEES_GA_TEMPS.txt`
+
+`put <DESKTOP_PAY_REPOSITORY_LOCATION>/DGAC/MQD_DONNEES_GA_TG.txt`
