@@ -10,7 +10,7 @@
 
 2. Se positionner dans le dossier User :
 
-`cd ../user`
+`cd sirh-paye-data/user`
 
 3. Télécharger le fichier existant dans le code source :
 
