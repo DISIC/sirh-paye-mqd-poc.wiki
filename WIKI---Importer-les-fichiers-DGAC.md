@@ -1,3 +1,5 @@
+0. Télécharger les fichiers existants en local issus de l'archive "DGAC.zip" :
+https://groupes.modernisation.gouv.fr/share/page/site/gouvernance-sirh-paye/document-details?nodeRef=workspace://SpacesStore/c3fc2347-d03b-4f3c-97a7-2721695f9802
 - Décompresser l'archive DGAC.zip
 
 Suivre les étapes de décompresser une archive protégée par un mot de passe :
@@ -5,20 +7,19 @@ https://github.com/DISIC/sirh-paye-mqd-poc/wiki/WIKI---Trucs-et-astuces
 
 - Insérer un ou plusieurs fichiers sur le serveur SFTP distant :
 
-0. Démarrer la machine virtuelle :
+1. Démarrer la machine virtuelle :
 
 `VirtualBox > Démarrer`
 
-1. Se connecter sur le serveur distant :
+2. Se connecter sur le serveur distant :
 
 `sftp -P 2222 sftpuser-mqdsirh@localhost`
 
-2. Se positionner dans le dossier DGAC :
+3. Se positionner dans le dossier DGAC :
 
 `cd sirh-paye-data/dgac`
 
-3. Télécharger les fichiers existants en local issus de l'archive "DGAC.zip" :
-https://groupes.modernisation.gouv.fr/share/page/site/gouvernance-sirh-paye/document-details?nodeRef=workspace://SpacesStore/c3fc2347-d03b-4f3c-97a7-2721695f9802
+4. Transférer les fichiers de l'archive "DGAC.zip" sur le serveur distant :
 
 `put <DESKTOP_DGAC_REPOSITORY_LOCATION>/DGAC/MQD_DONNEES_GA_ADRESSE.txt`
 
