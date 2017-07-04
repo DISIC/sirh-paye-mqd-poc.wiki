@@ -18,6 +18,7 @@ https://github.com/DISIC/sirh-paye-mqd-poc/wiki/WIKI---Trucs-et-astuces
 `cd sirh-paye-data/dgac`
 
 3. Télécharger les fichiers existants en local issus de l'archive "DGAC.zip" :
+https://groupes.modernisation.gouv.fr/share/page/site/gouvernance-sirh-paye/document-details?nodeRef=workspace://SpacesStore/c3fc2347-d03b-4f3c-97a7-2721695f9802
 
 `put <DESKTOP_DGAC_REPOSITORY_LOCATION>/DGAC/MQD_DONNEES_GA_ADRESSE.txt`
 
