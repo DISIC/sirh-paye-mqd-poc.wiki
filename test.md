@@ -1,1 +1,0 @@
-Le projet SIRH-PAY-MQD-Outils d'aide aux acteurs RH a pour objectif :
