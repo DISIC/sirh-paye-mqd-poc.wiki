@@ -6,7 +6,7 @@ https://groupes.modernisation.gouv.fr/share/page/site/gouvernance-sirh-paye/docu
 -> "[PAY]_Alignement_-_Listes_Non_alignés_(KA).zip" :
 https://groupes.modernisation.gouv.fr/share/page/site/gouvernance-sirh-paye/document-details?nodeRef=workspace://SpacesStore/bf7fc154-b480-4038-9192-cacce893885f
 
-- Décompresser les différentes archives et les déposer dans votre répertoire local : <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY
+- Décompresser les différentes archives dans votre répertoire local : <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY
 
 Suivre les étapes de décompresser une archive protégée par un mot de passe :
 https://github.com/DISIC/sirh-paye-mqd-poc/wiki/WIKI---Trucs-et-astuces
@@ -47,4 +47,4 @@ https://github.com/DISIC/sirh-paye-mqd-poc/wiki/WIKI---Trucs-et-astuces
 
 `put <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/Temps\ de\ travail.csv`
 
-`put <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/Temps\ de\ travail.csv`
+`put <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/MQD_DONNEES_PAY.txt`
