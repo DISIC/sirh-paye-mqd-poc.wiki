@@ -1,4 +1,4 @@
-- Télécharger en local les fichiers issus des archives suivantes :
+- Télécharger les archives suivantes :
 
 -> "DGAC.zip" :
 https://groupes.modernisation.gouv.fr/share/page/site/gouvernance-sirh-paye/document-details?nodeRef=workspace://SpacesStore/c3fc2347-d03b-4f3c-97a7-2721695f9802
