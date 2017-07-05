@@ -1,3 +1,16 @@
+- Télécharger en local les fichiers issus des archives suivantes :
+
+-> "DGAC.zip" :
+https://groupes.modernisation.gouv.fr/share/page/site/gouvernance-sirh-paye/document-details?nodeRef=workspace://SpacesStore/c3fc2347-d03b-4f3c-97a7-2721695f9802
+
+-> "[PAY]_Alignement_-_Listes_Non_alignés_(KA).zip" :
+https://groupes.modernisation.gouv.fr/share/page/site/gouvernance-sirh-paye/document-details?nodeRef=workspace://SpacesStore/bf7fc154-b480-4038-9192-cacce893885f
+
+- Décompresser les différentes archives et les déposer dans votre répertoire local : <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY
+
+Suivre les étapes de décompresser une archive protégée par un mot de passe :
+https://github.com/DISIC/sirh-paye-mqd-poc/wiki/WIKI---Trucs-et-astuces
+
 - Insérer un ou plusieurs fichiers sur le serveur SFTP distant :
 
 0. Démarrer la machine virtuelle :
@@ -12,8 +25,7 @@
 
 `cd sirh-paye-data/pay`
 
-3. Télécharger les fichiers existants en local issus de l'archive "[PAY]_Alignement_-_Listes_Non_alignés_(KA).zip" :
-https://groupes.modernisation.gouv.fr/share/page/site/gouvernance-sirh-paye/document-details?nodeRef=workspace://SpacesStore/bf7fc154-b480-4038-9192-cacce893885f
+3. Déposer les fichiers existants en local sur le serveur SFTP :
 
 `put <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/Etat\ Civil.csv`
 
@@ -32,5 +44,7 @@ https://groupes.modernisation.gouv.fr/share/page/site/gouvernance-sirh-paye/docu
 `put <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/NBI.csv`
 
 `put <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/Position.csv`
+
+`put <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/Temps\ de\ travail.csv`
 
 `put <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/Temps\ de\ travail.csv`
