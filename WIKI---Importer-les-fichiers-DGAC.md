@@ -2,7 +2,7 @@
 
 https://groupes.modernisation.gouv.fr/share/page/site/gouvernance-sirh-paye/document-details?nodeRef=workspace://SpacesStore/c3fc2347-d03b-4f3c-97a7-2721695f9802
 
-- Décompresser l'archive dans votre répoertoire local : <DESKTOP_DGAC_REPOSITORY_LOCATION>/DGAC
+- Décompresser l'archive dans votre répertoire local : <DESKTOP_DGAC_REPOSITORY_LOCATION>/DGAC
 
 Suivre les étapes de décompresser une archive protégée par un mot de passe :
 https://github.com/DISIC/sirh-paye-mqd-poc/wiki/WIKI---Trucs-et-astuces
