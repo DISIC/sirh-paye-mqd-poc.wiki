@@ -55,7 +55,7 @@ https://github.com/DISIC/sirh-paye-mqd-poc/wiki/WIKI---Trucs-et-astuces
 
 ### SUR LA VM DU SERVEUR SFTP
 
-0. Télécharger le fichier des comptes utilisateurs sur la VM depuis ton poste local :
+0. Télécharger les fichiers sur la VM depuis ton poste local :
 
 `scp -rf <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/* root@10.200.54.183:/tmp/PAY/`
 
