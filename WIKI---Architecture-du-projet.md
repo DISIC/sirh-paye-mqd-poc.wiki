@@ -15,15 +15,15 @@ Les applications de l'outil MQD SIRH / PAY sont :
 
 Les composants logiciels formant chaque application sont :
 - L’application **Données SIRH / PAY** composée de : 
-* le serveur SFTP pour le dépôt des fichiers SIRH, PAY et des comptes utilisateurs de l'IHM.
-* le composant Java-Tomcat Supplier contenant les batches d’interrogation du serveur SFTP, le traitement des données et l'enregistrement des données.
-* la base de données MongoDB pour le stockage des données formatées.
+** le serveur SFTP pour le dépôt des fichiers SIRH, PAY et des comptes utilisateurs de l'IHM.
+** le composant Java-Tomcat Supplier contenant les batches d’interrogation du serveur SFTP, le traitement des données et l'enregistrement des données.
+** la base de données MongoDB pour le stockage des données formatées.
 - L’application **IHM Restitution** composé de :
-* un composant Java-Tomcat-JSF-Primefaces Reporting pour la consultation et la manipulation des données.
+** un composant Java-Tomcat-JSF-Primefaces Reporting pour la consultation et la manipulation des données.
 - L’application **Historique des Actions / Statistiques** composé de :
-* Logback pour la création des traces.
-* Logstash pour les batches de collecte et de transformation des traces.
-* ElasticSearch pour le stockage des traces utilisées dans le cadre de traçabilité d'un historique (avec purge régulière) des actions serveurs et utilisateurs ainsi que pour la génération de statistiques.
+** Logback pour la création des traces.
+** Logstash pour les batches de collecte et de transformation des traces.
+** ElasticSearch pour le stockage des traces utilisées dans le cadre de traçabilité d'un historique (avec purge régulière) des actions serveurs et utilisateurs ainsi que pour la génération de statistiques.
 
 [Cartographie Logicielle](https://groupes.modernisation.gouv.fr/share/proxy/alfresco/slingshot/node/content/workspace/SpacesStore/aa189f10-4414-4c22-9fdc-3afdad950836/POC%20MQD%20SIRH-PAY%20-%20Cartographie%20Logicielle.png)
 
