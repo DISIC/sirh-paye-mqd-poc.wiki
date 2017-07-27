@@ -4,7 +4,7 @@
 
 https://groupes.modernisation.gouv.fr/share/page/site/gouvernance-sirh-paye/documentlibrary#filter=path%7C%2FCAPITALISATION%2FMQDRH%2520-%2520initiatives%2520sur%2520la%2520qualit%25E9%2520des%2520donn%25E9es%2F50%2520Outillage%2520MQD%2FOutils%2520-%2520POC%2520Aide%2520aux%2520acteurs%2520RH%2FDonn%25E9es%2FListe%2520des%2520utilisateurs%7C&page=1
 
-- Insérer un ou plusieurs fichiers sur le serveur SFTP distant :
+- Insérer le fichier sur le serveur SFTP distant :
 
 ### SUR UN POSTE DE DÉVELOPPEMENT LOCAL
 
