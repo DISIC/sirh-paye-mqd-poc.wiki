@@ -31,7 +31,7 @@ _Pré-requis :_
 
 `./livraison-projet.sh [CURRENT-RELEASE-VERSION]`
 
-3. Vérifier le bon déroulement la livraison
+3. Vérifier le bon déroulement de la livraison
 
 - Vérifier que les composants se sont bien démarrés et leur date de démarrage :
 
