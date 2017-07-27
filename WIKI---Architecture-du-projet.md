@@ -2,7 +2,7 @@
 
 La plateforme de mise en qualité des données SIRH / PAY propose plusieurs fonctionnalités comme indiqué dans l’architecture ci-après :
 
-![Architecture Fonctionelle](https://drive.google.com/open?id=0BzrtdBUD1N_3M0V3WlY1OXN5eHc)
+https://drive.google.com/open?id=0BzrtdBUD1N_3M0V3WlY1OXN5eHc
 
 2. Architecture fonctionnelle et logicielle
 
