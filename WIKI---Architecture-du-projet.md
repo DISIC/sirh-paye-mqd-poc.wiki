@@ -34,6 +34,7 @@ La compatibilité des IHM liée au navigateur des postes de travail est assurée
 - Opera
 
 3.2 Logiciel des serveurs
+
 Le choix d'OCTO Technology est lié à des outils open source éprouvés et à leur flexibilité :
 - Langage de programmation IHM : Java 8, JSF 2.2 et Primefaces 6.1
 - Langage de programmation Back-Office : Java 8
