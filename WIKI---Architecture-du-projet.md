@@ -47,6 +47,7 @@ Les sites concernés sont :
 Un poste bureautique est mis à disposition dans les locaux du MSO
 
 5. Administration
+
 5.1. Gestion des droits d’accès aux applications métiers.
 Elle est faite au travers des applications métier.
 Une matrice des rôles et des applications est à dresser.
