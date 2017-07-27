@@ -72,7 +72,7 @@ Elle est faite au travers des outils installés par OCTO Technology dans le cadr
 
 L’exploitabilité du système est assurée par une architecture séparant les couches métier des couches techniques, avec peu de couplage entre les composants, des moyens de déploiement et des outils d’exploitation.
 
-6.1 Exploitabilité du logiciel du RELAIS
+6.1 Exploitabilité du logiciel
 
 L’utilisation de logiciels open source, du framework Java et de scripts shell garantissant une intégration quasi-continue des modules.
 Une gestion de configuration est intégrée.
@@ -95,7 +95,7 @@ Il n’y a pas de chiffrement des données stockées dans le Datacenter.
 
 7.3 Authentification
 
-Elle concerne les postes-utilisateurs, les serveurs et les systèmes externes au Relais :
+Elle concerne les postes-utilisateurs, les serveurs et les systèmes externes à l'outil MQD :
 - Authentification des utilisateurs par le module Reporting de chaque composant applicatif,
 - Authentification du serveur par certificat SSL ou mot de passe
 - Connexion SFTP au serveur contenant les données : utilisation de mot de passe
