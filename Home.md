@@ -1,6 +1,6 @@
 Bienvenue sur le WIKI du POC de Mise en Qualité des Données SIRH-PAY!
 
-Le WIKI contient la description de l'architecture du projet.
+Le WIKI contient la description de l'[Architecture du projet](https://github.com/DISIC/sirh-paye-mqd-poc/wiki/WIKI---Architecture-du-projet).
 
 Le WIKI contient les procédures pour effectuer :
 1. [Montée de version et Livraison](https://github.com/DISIC/sirh-paye-mqd-poc/wiki/WIKI---Mont%C3%A9e-de-version-et-Proc%C3%A9dure-de-livraison) sur l'environnement de démo
