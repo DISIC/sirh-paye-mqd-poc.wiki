@@ -1,6 +1,6 @@
 1. Création d'une nouvelle version stable du projet :
 
-- Récupérer le code source du projet à partir de la branche à livrer :
+- Récupérer le code source du projet à partir de la branche à livrer (par défaut : master) :
 
 `git clone -b <BRANCH_NAME> git@github.com:DISIC/sirh-paye-mqd-poc.git`
 
