@@ -41,7 +41,7 @@ Le choix d'OCTO Technology est lié à des outils open source éprouvés et à l
 - Repertoire sécurisé des données : Serveur SFTP (avec OpenSSH)
 - Système d’exploitation : CentOS 7
 
-4 Sites concernés par la plate-forme
+4. Sites concernés par la plate-forme
 Les sites concernés sont :
 - Un site de démo / recette (tests et de qualification) situé chez l’hébergeur auquel accèdent les Partenaires et les acteurs du projet.
 Un poste bureautique est mis à disposition dans les locaux du MSO
