@@ -16,7 +16,7 @@ Cette opération permet de :
 
 2. Procéder à la livraison du TAG [CURRENT-RELEASE-VERSION] sur l'environnement de démo :
 
-Pré-requis :
+_Pré-requis :_
 
 - Câbler son ordinateur sur le réseau MSO
 
@@ -24,7 +24,7 @@ Pré-requis :
 
 `ssh root@10.200.54.183`
 
-Installer la version [CURRENT-RELEASE-VERSION] du projet sur la VM :
+- Installer la version [CURRENT-RELEASE-VERSION] du projet sur la VM :
 
 `cd /tmp`
 
