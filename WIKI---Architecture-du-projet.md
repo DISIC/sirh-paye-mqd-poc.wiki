@@ -14,11 +14,11 @@ Les applications de l'outil MQD SIRH / PAY sont :
 - Le module de **Logs** permet la transformation des traces, la génération de statistiques, de reporting et du stockage de l'historique des actions réalisées sur les différentes autres applications.
 
 Les composants logiciels formant chaque application sont :
-> L’application **Données SIRH / PAY** composée de : 
+=> L’application **Données SIRH / PAY** composée de : 
 - le serveur SFTP pour le dépôt des fichiers SIRH, PAY et des comptes utilisateurs de l'IHM.
 - le composant Java-Tomcat Supplier contenant les batches d’interrogation du serveur SFTP, le traitement des données et l'enregistrement des données.
 - la base de données MongoDB pour le stockage des données formatées.
-> L’application **IHM Restitution** composé de :
+=> L’application **IHM Restitution** composé de :
 - un composant Java-Tomcat-JSF-Primefaces Reporting pour la consultation et la manipulation des données.
 L’application **Historique des Actions / Statistiques** composé de :
 - Logback pour la création des traces.
