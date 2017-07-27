@@ -13,6 +13,7 @@
 Cette opération permet de :
 - Créer un TAG [CURRENT-RELEASE-VERSION] du projet dans l'état actuel des travaux sur la BRANCH.
 - Monter de version la version de développement vers [NEXT-RELEASE-VERSION]-SNAPSHOT sur la BRANCH.
+
 https://github.com/DISIC/sirh-paye-mqd-poc/blob/master/mqd-root-project/README.md
 
 2. Procéder à la livraison du TAG [CURRENT-RELEASE-VERSION] sur l'environnement de démo :
@@ -20,7 +21,6 @@ https://github.com/DISIC/sirh-paye-mqd-poc/blob/master/mqd-root-project/README.m
 _Pré-requis :_
 
 - Câbler son ordinateur sur le réseau MSO
-
 - Se connecter à la VM de l'environnement de démo :
 
 `ssh root@10.200.54.183`
