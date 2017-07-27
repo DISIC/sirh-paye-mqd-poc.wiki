@@ -6,7 +6,7 @@ https://groupes.modernisation.gouv.fr/share/page/site/gouvernance-sirh-paye/docu
 
 - Insérer un ou plusieurs fichiers sur le serveur SFTP distant :
 
-## SUR UN POSTE DE DÉVELOPPEMENT LOCAL
+### SUR UN POSTE DE DÉVELOPPEMENT LOCAL
 
 0. Démarrer la machine virtuelle :
 
@@ -24,7 +24,7 @@ https://groupes.modernisation.gouv.fr/share/page/site/gouvernance-sirh-paye/docu
 
 `put <DESKTOP_USERS_REPOSITORY_LOCATION>/Utilisateurs v[X.X].csv Utilisateurs.csv`
 
-## SUR LA VM DU SERVEUR SFTP
+### SUR LA VM DU SERVEUR SFTP
 
 0. Télécharger le fichier des comptes utilisateurs sur la VM depuis ton poste local :
 
