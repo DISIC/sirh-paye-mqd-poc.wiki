@@ -15,6 +15,8 @@ https://github.com/DISIC/sirh-paye-mqd-poc/wiki/WIKI---Trucs-et-astuces
 
 - Insérer un ou plusieurs fichiers sur le serveur SFTP distant :
 
+### SUR UN POSTE DE DÉVELOPPEMENT LOCAL
+
 0. Démarrer la machine virtuelle :
 
 `VirtualBox > Démarrer`
@@ -50,3 +52,45 @@ https://github.com/DISIC/sirh-paye-mqd-poc/wiki/WIKI---Trucs-et-astuces
 `put <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/Temps\ de\ travail.csv`
 
 `put <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/MQD_DONNEES_PAY.txt`
+
+### SUR LA VM DU SERVEUR SFTP
+
+0. Télécharger le fichier des comptes utilisateurs sur la VM depuis ton poste local :
+
+`scp -rf <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/* root@10.200.54.183:/tmp/PAY/`
+
+1. Se connecter sur la VM :
+
+`ssh root@10.200.54.183`
+
+2. Se connecter sur le serveur distant :
+
+`sftp -P 22 sftpuser-mqdsirh@localhost`
+
+3. Se positionner dans le dossier Pay :
+
+`cd sirh-paye-data/pay`
+
+4. Déposer les fichiers existants en local sur le serveur SFTP :
+
+`put /tmp/PAY/Etat\ Civil.csv`
+
+`put /tmp/PAY/Absence.csv`
+
+`put /tmp/PAY/Adresse.csv`
+
+`put /tmp/PAY/Carriere.csv`
+
+`put /tmp/PAY/Coor\ banc.csv`
+
+`put /tmp/PAY/Enfants.csv`
+
+`put /tmp/PAY/Global.csv`
+
+`put /tmp/PAY/NBI.csv`
+
+`put /tmp/PAY/Position.csv`
+
+`put /tmp/PAY/Temps\ de\ travail.csv`
+
+`put /tmp/PAY/PAY/MQD_DONNEES_PAY.txt`
