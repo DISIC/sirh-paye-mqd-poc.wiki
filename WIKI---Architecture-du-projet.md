@@ -2,10 +2,10 @@
 
 La plateforme de mise en qualité des données SIRH / PAY propose plusieurs fonctionnalités comme indiqué dans l’architecture ci-après :
 
-> Repository  >  Supplier  >
->                             Storages
->                             Logs
->                Reporting >
+`Repository  >  Supplier  >`
+                             `Storages`
+                             `Logs`
+                `Reporting >`
 
 2. Architecture fonctionnelle et logicielle
 Les applications de l'outil MQD SIRH / PAY sont :
@@ -47,7 +47,6 @@ Le choix d'OCTO Technology est lié à des outils open source éprouvés et à l
 Les sites concernés sont :
 - Un site de démo / recette (tests et de qualification) situé chez l’hébergeur auquel accèdent les Partenaires et les acteurs du projet.
 Un poste bureautique est mis à disposition dans les locaux du MSO
-
 
 5. Administration
 
