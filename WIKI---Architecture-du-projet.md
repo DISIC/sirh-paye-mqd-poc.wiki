@@ -21,9 +21,9 @@ Les composants logiciels formant chaque application sont :
 - L’application **IHM Restitution** composé de :
     - un composant Java-Tomcat-JSF-Primefaces Reporting pour la consultation et la manipulation des données.
 - L’application **Historique des Actions / Statistiques** composé de :
-    - Logback pour la création des traces.
-    - Logstash pour les batches de collecte et de transformation des traces.
-    - ElasticSearch pour le stockage des traces utilisées dans le cadre de traçabilité d'un historique (avec purge régulière) des actions serveurs et utilisateurs ainsi que pour la génération de statistiques.
+    - le gestionnaire de logs Logback pour la création des traces.
+    - le collecteur de logs Logstash pour les batches de collecte et de transformation des traces.
+    - la base de données ElasticSearch pour le stockage des traces utilisées dans le cadre de traçabilité d'un historique (avec purge régulière) des actions serveurs et utilisateurs ainsi que pour la génération de statistiques.
 
 [Cartographie Logicielle](https://groupes.modernisation.gouv.fr/share/proxy/alfresco/slingshot/node/content/workspace/SpacesStore/aa189f10-4414-4c22-9fdc-3afdad950836/POC%20MQD%20SIRH-PAY%20-%20Cartographie%20Logicielle.png)
 
