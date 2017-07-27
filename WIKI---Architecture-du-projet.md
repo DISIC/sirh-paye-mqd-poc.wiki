@@ -19,7 +19,7 @@ Les composants logiciels formant chaque application sont :
     - le composant Java-Tomcat Supplier contenant les batches d’interrogation du serveur SFTP, le traitement des données et l'enregistrement des données.
     - la base de données MongoDB pour le stockage des données formatées.
 - L’application **IHM Restitution** composé de :
-    - un composant Java-Tomcat-JSF-Primefaces Reporting pour la consultation et la manipulation des données.
+    - le composant Java-Tomcat-JSF-Primefaces Reporting pour la consultation et la manipulation des données.
 - L’application **Historique des Actions / Statistiques** composé de :
     - le gestionnaire de logs Logback pour la création des traces.
     - le collecteur de logs Logstash pour les batches de collecte et de transformation des traces.
