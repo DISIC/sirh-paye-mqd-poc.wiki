@@ -2,10 +2,7 @@
 
 La plateforme de mise en qualité des données SIRH / PAY propose plusieurs fonctionnalités comme indiqué dans l’architecture ci-après :
 
-`Repository  >  Supplier  >`
-                             `Storages`
-                             `Logs`
-                `Reporting >`
+![Architecture Fonctionelle](https://drive.google.com/open?id=0BzrtdBUD1N_3M0V3WlY1OXN5eHc)
 
 2. Architecture fonctionnelle et logicielle
 
@@ -13,7 +10,7 @@ Les applications de l'outil MQD SIRH / PAY sont :
 - Le module **Repository** permet le stockage des données de manière pérenne et de garantir un accès sécurisé.
 - L’application **Supplier** permet de vérifier l’intégrité des données RH et PAY, d'agréger les informations en vue de détecter des écarts et de remonter des anomalies et des alertes.
 - L'application **Reporting** permet de restituer les écarts constatés et d'assurer les fonctionnalités auprès des utilisateurs en fonction de leur profil.
-- La zone de **Stockage** est chargée de stocker les informations pivot provenant des SIRH et du service PAY pour redistribuer l’information auprès des gestionnaires.
+- La zone de **Storage** est chargée de stocker les informations pivot provenant des SIRH et du service PAY pour redistribuer l’information auprès des gestionnaires.
 - Le module de **Logs** permet la transformation des traces, la génération de statistiques, de reporting et du stockage de l'historique des actions réalisées sur les différentes autres applications.
 
 
