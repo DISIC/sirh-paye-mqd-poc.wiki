@@ -49,8 +49,8 @@ La compatibilité des IHM liée au navigateur des postes de travail est assurée
 3.2 Logiciel des serveurs
 
 Le choix d'OCTO Technology est lié à des outils open source éprouvés et à leur flexibilité :
-- Langage de programmation IHM : Java 8, JSF 2.2 et Primefaces 6.1
-- Langage de programmation Back-Office : Java 8
+- Langage de programmation IHM : Java 8, Spring 4.3, Spring Security 4.2, JSF 2.2 et Primefaces 6.1
+- Langage de programmation Back-Office : Java 8, Spring 4.3 et Spring Integration 4.3
 - Outil de build : Maven 3
 - Serveur web : Apache Tomcat 8.0
 - Base de données : MongoDB 3.4 et Elasticsearch 5.5
