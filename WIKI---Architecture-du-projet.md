@@ -119,6 +119,7 @@ Un poste bureautique est mis à disposition dans les locaux des MSO
 6.1 Gestion des droits d’accès aux applications métiers.
 
 Elle est faite au travers des applications métier.
+
 Une matrice des rôles et des applications est à dresser.
 
 6.2 Gestion des droits d’accès aux logiciels techniques.
@@ -141,6 +142,7 @@ L’exploitabilité du système est assurée par une architecture séparant les 
 7.1 Exploitabilité du logiciel
 
 L’utilisation de logiciels open source, du framework Java et de scripts shell garantissant une intégration quasi-continue des modules.
+
 Une gestion de configuration est intégrée.
 
 Pour le déploiement, un script shell permet le déploiement de configurations sur l'environnement de démo en quelques secondes. Son utilisation garantit l'idempotence des déploiements.
@@ -155,7 +157,9 @@ L'ensemble de la sécurité de l'environnement de démo est géré par l'héberg
 8.2 Chiffrement
 
 Les données et les flux sont confidentiels.
+
 Les données sont stockées sur le gestionnaire électronique de documents Alfresco accessible sur autorisation des ministères.
+
 Chaque document sensible est protégé par un mot de passe connu que par certains membres des équipes du projet.
 Il n’y a pas de chiffrement des données stockées dans le Datacenter.
 
