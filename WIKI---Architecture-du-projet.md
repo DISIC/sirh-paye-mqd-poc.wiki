@@ -2,7 +2,7 @@
 
 La plateforme de mise en qualité des données SIRH / PAY propose plusieurs fonctionnalités comme indiqué dans l’architecture ci-après :
 
-[Aperçu des fonctionnalités de la solution](https://groupes.modernisation.gouv.fr/share/proxy/alfresco/slingshot/node/content/workspace/SpacesStore/1dc05026-45c6-4103-b8ca-f468d4f92d84/POC%20MQD%20SIRH-PAY%20-%20Fonctionnalit%c3%a9s%20Solution.png)
+[Aperçu des fonctionnalités de la solution](https://groupes.modernisation.gouv.fr/share/proxy/alfresco/slingshot/node/content/workspace/SpacesStore/b950a993-7ab8-476a-9d1f-0bdfd71985ef/POC%20MQD%20SIRH-PAY%20-%20Fonctionnalit%c3%a9s%20Solution.png)
 
 2. Architecture fonctionnelle et logicielle
 
