@@ -60,8 +60,8 @@ Le choix d'OCTO Technology est lié à des outils open source éprouvés et à l
 4. Sites concernés par la plate-forme
 
 Les sites concernés sont :
-- Un site de démo / recette (tests et de qualification) situé chez l’hébergeur auquel accèdent les Partenaires et les acteurs du projet.
-Un poste bureautique est mis à disposition dans les locaux du MSO
+- Un site de démo / recette (tests et de qualification) situé chez l’hébergeur des MSO auquel accèdent les Partenaires et les acteurs du projet.
+Un poste bureautique est mis à disposition dans les locaux des MSO
 
 5. Administration
 
@@ -72,7 +72,7 @@ Une matrice des rôles et des applications est à dresser.
 
 5.2 Gestion des droits d’accès aux logiciels techniques.
 
-Elle est faite au travers des outils installés par l’hébergeur MSO dans le cadre de :
+Elle est faite au travers des outils installés par l’hébergeur des MSO dans le cadre de :
 - Java
 - Maven
 - MongoDB
@@ -92,14 +92,14 @@ L’exploitabilité du système est assurée par une architecture séparant les 
 L’utilisation de logiciels open source, du framework Java et de scripts shell garantissant une intégration quasi-continue des modules.
 Une gestion de configuration est intégrée.
 
-Pour le déploiement, un script shell permet le télé-déploiement de configurations sur l'environnement de démo en quelques secondes. Son utilisation garantit l'idempotence des déploiements.
-L'intérêt de cette solution réside dans sa simplicité de mise en place et sa maintenabilité. 
+Pour le déploiement, un script shell permet le déploiement de configurations sur l'environnement de démo en quelques secondes. Son utilisation garantit l'idempotence des déploiements.
+L'intérêt de cette solution réside dans sa simplicité de mise en place et sa maintenabilité.
 
 7. Sécurité
 
 7.1 Cloisonnement des environnements
 
-L'ensemble de la sécurité de l'environnement de démo est géré par l'hébergeur du MSO.
+L'ensemble de la sécurité de l'environnement de démo est géré par l'hébergeur des MSO.
 
 7.2 Chiffrement
 
@@ -112,9 +112,9 @@ Il n’y a pas de chiffrement des données stockées dans le Datacenter.
 
 Elle concerne les postes-utilisateurs, les serveurs et les systèmes externes à l'outil MQD :
 - Authentification des utilisateurs par le module Reporting de chaque composant applicatif,
-- Authentification du serveur par certificat SSL ou mot de passe
-- Connexion SFTP au serveur contenant les données : utilisation de mot de passe
+- Authentification du serveur par certificat SSL ou mot de passe,
+- Connexion SFTP au serveur contenant les données : accès par mot de passe
 
 7.4 Zone d’accès au SI
 
-Les dispositifs de protection des accès du SI (pare-feu, filtrage réseau) sont fournis par l’hébergeur MSO.
+Les dispositifs de protection des accès du SI (pare-feu, filtrage réseau) sont fournis par l’hébergeur des MSO.
