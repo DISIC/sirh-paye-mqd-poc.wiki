@@ -4,7 +4,7 @@ Le WIKI contient la description de l'[Architecture du projet](https://github.com
 
 Le WIKI contient les procédures d'exploitation pour effectuer :
 1. [Montée de version et Livraison](https://github.com/DISIC/sirh-paye-mqd-poc/wiki/WIKI---Mont%C3%A9e-de-version-et-Proc%C3%A9dure-de-livraison) sur l'environnement de démo
-2. Arrêt / Démarrage des services sur l'environnement de démo
+2. [Arrêt / Démarrage des services](https://github.com/DISIC/sirh-paye-mqd-poc/wiki/WIKI---Arr%C3%AAt---D%C3%A9marrage-des-services) sur l'environnement de démo
 3. Opérations MongoDB
 
 Le WIKI contient les informations pour charger les données sur un serveur SFTP :
