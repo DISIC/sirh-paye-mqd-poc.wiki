@@ -2,7 +2,7 @@
 
 La plateforme de mise en qualité des données SIRH / PAY propose plusieurs fonctionnalités comme indiqué dans l’architecture ci-après :
 
-[Schéma Architecture Fonctionelle](https://groupes.modernisation.gouv.fr/share/proxy/alfresco/slingshot/node/content/workspace/SpacesStore/7233a6ad-0779-48b4-8f4a-6a1d115f44a3/POC%20MQD%20SIRH-PAY%20-%20Architecture%20Fonctionnelle.png)
+[Aperçu des fonctionnalités de la solution](https://groupes.modernisation.gouv.fr/share/proxy/alfresco/slingshot/node/content/workspace/SpacesStore/1dc05026-45c6-4103-b8ca-f468d4f92d84/POC%20MQD%20SIRH-PAY%20-%20Fonctionnalit%c3%a9s%20Solution.png)
 
 2. Architecture fonctionnelle et logicielle
 
@@ -12,6 +12,8 @@ Les applications de l'outil MQD SIRH / PAY sont :
 - L'application **Reporting** permet de restituer les écarts constatés et d'assurer les fonctionnalités auprès des utilisateurs en fonction de leur profil.
 - La zone de **Storage** est chargée de stocker les informations pivot provenant des SIRH et du service PAY pour redistribuer l’information auprès des gestionnaires.
 - Le module de **Logs** permet la transformation des traces, la génération de statistiques, de reporting et du stockage de l'historique des actions réalisées sur les différentes autres applications.
+
+[Schéma Architecture Fonctionelle](https://groupes.modernisation.gouv.fr/share/proxy/alfresco/slingshot/node/content/workspace/SpacesStore/7233a6ad-0779-48b4-8f4a-6a1d115f44a3/POC%20MQD%20SIRH-PAY%20-%20Architecture%20Fonctionnelle.png)
 
 Les composants logiciels formant chaque application sont :
 - L’application **Données SIRH / PAY** composée de : 
