@@ -32,7 +32,9 @@ Les composants logiciels formant chaque application sont :
 4. Organisation technique
 
 4.1 Structure multi-modulaire
+
 Le projet respecte les bonnes pratiques Maven et de gestion de configuration actuelles :
+
 mqd-root-project : répertoire racine du code source
 - parent - ce module contient : 
     - le gestionnaire des versions des dépendances Maven
@@ -90,7 +92,8 @@ mqd-root-project : répertoire racine du code source
 
 4.2 Profils existant dans Maven
 
-Il existe 2 profils Maven dans la structure du projet. 
+Il existe 2 profils Maven dans la structure du projet.
+
 Chacun d'entre eux étant associé à un environnement :
 - local (par défaut) : poste de développement
 - demo : site de démo / recette
