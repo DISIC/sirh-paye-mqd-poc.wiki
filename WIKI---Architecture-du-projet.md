@@ -100,11 +100,11 @@ Chacun d'entre eux étant associé à un environnement :
 
 4.3 Inter-dépendance entre les couches
 
-1 - Fichiers XHTML / CSS / JS et Images (webapp) : gestion de l'affichage des composants Primefaces et JSF
-2 - Bean (webapp) : contrôleur des actions utilisateurs
-3 - Service (core) : traitement métiers sur les données transitées
-4 - BC (commons:storage pour MongoDB OU persistence pour Elasticsearch) : appel simple ou multiples des méthodes CRUD de la couche DAO
-5 - DAO (commons:storage pour MongoDB OU persistence pour Elasticsearch) : opérations CRUD vers la base de données
+    1. Fichiers XHTML / CSS / JS et Images (webapp) : gestion de l'affichage des composants Primefaces et JSF
+    2. Bean (webapp) : contrôleur des actions utilisateurs
+    3. Service (core) : traitement métiers sur les données transitées
+    4. BC (commons:storage pour MongoDB OU persistence pour Elasticsearch) : appel simple ou multiples des méthodes CRUD de la couche DAO
+    5. DAO (commons:storage pour MongoDB OU persistence pour Elasticsearch) : opérations CRUD vers la base de données
 
 5. Sites concernés par la plate-forme
 
