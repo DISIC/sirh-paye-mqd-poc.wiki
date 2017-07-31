@@ -74,7 +74,11 @@ mqd-root-project : répertoire racine du code source
     - routing - ce module contient :
         - la couche de routage des données entre les services métiers et les endpoints
     - webapp - ce module contient :
-        - la couche de gestion de la vue graphique et de manipulation des données côté client
+        - la couche de gestion des composants graphiques
+        - la couche de contrôle de la restitution des données de l'utilisateur et des actions utilisateurs côté Front
+        - les différents modèles de vue JSF/Primefaces pour gérer l'affichage des données côté Front
+        - les fabriques permettant de convertir un modèle de vue en objet DTO et vice-versa
+        - la gestion de la sécurité de l'application et l'authentification à l'outil
         - les informations de configuration et de déploiement de l'application Web
 - supplier
     - config - ce module contient :
