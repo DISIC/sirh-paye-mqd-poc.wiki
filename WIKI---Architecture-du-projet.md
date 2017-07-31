@@ -29,9 +29,9 @@ Les composants logiciels formant chaque application sont :
 
 [Cartographie Logicielle](https://groupes.modernisation.gouv.fr/share/proxy/alfresco/slingshot/node/content/workspace/SpacesStore/aa189f10-4414-4c22-9fdc-3afdad950836/POC%20MQD%20SIRH-PAY%20-%20Cartographie%20Logicielle.png)
 
-4. Organisation technique
+3. Organisation technique
 
-4.1 Structure multi-modulaire
+3.1 Structure multi-modulaire
 
 Le projet respecte les bonnes pratiques Maven et de gestion de configuration actuelles :
 
@@ -94,7 +94,7 @@ mqd-root-project : répertoire racine du code source
         - la couche de gestion des clients web services
         - les informations de configuration et de déploiement de l'application Web
 
-4.2 Profils existant dans Maven
+3.2 Profils existant dans Maven
 
 Il existe 2 profils Maven dans la structure du projet.
 
@@ -102,7 +102,7 @@ Chacun d'entre eux étant associé à un environnement :
 - local (par défaut) : poste de développement
 - demo : site de démo / recette
 
-4.3 Inter-dépendance entre les couches
+3.3 Inter-dépendance entre les couches
 
     1. Fichiers XHTML / CSS / JS et Images (webapp) : gestion de l'affichage des composants Primefaces et JSF
     2. Bean (webapp) : contrôleur des actions utilisateurs
@@ -112,21 +112,22 @@ Chacun d'entre eux étant associé à un environnement :
 
 Les modules qui n'apparaissent sont transverses à ces différentes couches.
 
-5. Sites concernés par la plate-forme
+4. Sites concernés par la plate-forme
 
 Les sites concernés sont :
 - Un site de démo / recette (tests et de qualification) situé chez l’hébergeur des MSO auquel accèdent les Partenaires et les acteurs du projet.
+
 Un poste bureautique est mis à disposition dans les locaux des MSO
 
-6. Administration
+5. Administration
 
-6.1 Gestion des droits d’accès aux applications métiers.
+5.1 Gestion des droits d’accès aux applications métiers.
 
 Elle est faite au travers des applications métier.
 
 Une matrice des rôles et des applications est à dresser.
 
-6.2 Gestion des droits d’accès aux logiciels techniques.
+5.2 Gestion des droits d’accès aux logiciels techniques.
 
 Elle est faite au travers des outils installés par l’hébergeur des MSO dans le cadre de :
 - Java
@@ -139,11 +140,11 @@ Elle est faite au travers des outils installés par OCTO Technology dans le cadr
 - Serveur SFTP
 - Apache Tomcat (partiellement)
 
-7. Exploitabilité
+6. Exploitabilité
 
 L’exploitabilité du système est assurée par une architecture séparant les couches métier des couches techniques, avec peu de couplage entre les composants, des moyens de déploiement et des outils d’exploitation.
 
-7.1 Exploitabilité du logiciel
+6.1 Exploitabilité du logiciel
 
 L’utilisation de logiciels open source, du framework Java et de scripts shell garantissant une intégration quasi-continue des modules.
 
@@ -152,13 +153,13 @@ Une gestion de configuration est intégrée.
 Pour le déploiement, un script shell permet le déploiement de configurations sur l'environnement de démo en quelques secondes. Son utilisation garantit l'idempotence des déploiements.
 L'intérêt de cette solution réside dans sa simplicité de mise en place et sa maintenabilité.
 
-8. Sécurité
+7. Sécurité
 
-8.1 Cloisonnement des environnements
+7.1 Cloisonnement des environnements
 
 L'ensemble de la sécurité de l'environnement de démo est géré par l'hébergeur des MSO.
 
-8.2 Chiffrement
+7.2 Chiffrement
 
 Les données et les flux sont confidentiels.
 
@@ -167,13 +168,13 @@ Les données sont stockées sur le gestionnaire électronique de documents Alfre
 Chaque document sensible est protégé par un mot de passe connu que par certains membres des équipes du projet.
 Il n’y a pas de chiffrement des données stockées dans le Datacenter.
 
-8.3 Authentification
+7.3 Authentification
 
 Elle concerne les postes-utilisateurs, les serveurs et les systèmes externes à l'outil MQD :
 - Authentification des utilisateurs par le module Reporting de chaque composant applicatif,
 - Authentification du serveur par certificat SSL ou mot de passe,
 - Connexion SFTP au serveur contenant les données : accès par mot de passe
 
-8.4 Zone d’accès au SI
+7.4 Zone d’accès au SI
 
 Les dispositifs de protection des accès du SI (pare-feu, filtrage réseau) sont fournis par l’hébergeur des MSO.
