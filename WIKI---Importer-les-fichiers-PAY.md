@@ -57,11 +57,11 @@ https://github.com/DISIC/sirh-paye-mqd-poc/wiki/WIKI---Trucs-et-astuces
 
 0. Télécharger les fichiers sur la VM depuis ton poste local :
 
-`scp -rf <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/* root@10.200.54.183:/tmp/PAY/`
+`scp -rf <DESKTOP_PAY_REPOSITORY_LOCATION>/PAY/* login@10.200.xx.yyy:/tmp/PAY/`
 
 1. Se connecter sur la VM :
 
-`ssh root@10.200.54.183`
+`ssh login@10.200.xx.yyy`
 
 2. Se connecter sur le serveur distant :
 
