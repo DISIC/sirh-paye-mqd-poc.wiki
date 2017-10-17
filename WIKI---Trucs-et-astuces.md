@@ -1,4 +1,4 @@
-- Décompresser une archive protégée par un mot de passe (e.g. DGAC) :
+- Décompresser une archive protégée par un mot de passe :
 
 1. Pré-requis sous CentOS, installer les librairies suivantes :
 
