@@ -34,11 +34,11 @@ https://groupes.modernisation.gouv.fr/share/page/site/gouvernance-sirh-paye/docu
 
 0. Télécharger les fichiers sur la VM depuis ton poste local :
 
-`scp -rf <DESKTOP_CALENDRIERS_REPOSITORY_LOCATION>/CALENDRIERS/* root@10.200.54.183:/tmp/CALENDRIERS/`
+`scp -rf <DESKTOP_CALENDRIERS_REPOSITORY_LOCATION>/CALENDRIERS/* login@10.200.xx.yyy:/tmp/CALENDRIERS/`
 
 1. Se connecter sur la VM :
 
-`ssh root@10.200.54.183`
+`ssh login@10.200.xx.yyy`
 
 2. Se connecter sur le serveur distant :
 
