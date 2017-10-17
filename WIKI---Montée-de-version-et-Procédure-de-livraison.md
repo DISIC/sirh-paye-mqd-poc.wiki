@@ -23,7 +23,7 @@ _Pré-requis :_
 - Câbler son ordinateur sur le réseau MSO
 - Se connecter à la VM de l'environnement de démo :
 
-`ssh root@10.200.54.183`
+`ssh login@10.200.xx.yyy`
 
 - Installer la version [CURRENT-RELEASE-VERSION] du projet sur la VM :
 
@@ -45,4 +45,4 @@ _Pré-requis :_
 
 - Accéder au composant reporting via un navigateur web et vérifier la version déployée dans la page d'authentification :
 
-`http://10.200.54.183:8080/reporting/`
+`http://10.200.xx.yyy:8080/reporting/`
