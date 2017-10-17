@@ -1,4 +1,4 @@
-Bienvenue sur le WIKI du POC de Mise en Qualité des Données SIRH-PAY!
+Bienvenue sur le WIKI du POC de Mise en Qualité des Données SIRH-PAYE !
 
 Le WIKI contient la description de l'[Architecture du projet](https://github.com/DISIC/sirh-paye-mqd-poc/wiki/WIKI---Architecture-du-projet).
 
