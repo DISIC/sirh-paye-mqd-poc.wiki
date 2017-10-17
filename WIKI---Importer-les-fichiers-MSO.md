@@ -50,7 +50,7 @@ https://groupes.modernisation.gouv.fr/share/page/site/gouvernance-sirh-paye/docu
 
 1. Se connecter sur la VM :
 
-`ssh root@10.200.54.183`
+`ssh login@10.200.xx.yyy`
 
 2. Se connecter sur le serveur distant :
 
